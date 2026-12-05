@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Time Trek - Year 4 History</title>
+  <meta name="description" content="A fun Year 4 history learning website">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Time Trek home">
+      <span class="brand-mark">⌛</span>
+      <span>TIME <strong>TREK</strong></span>
+    </a>
+    <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="active" href="#top">Home</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#explore">Explore</a>
+      <a href="#video">Video recap</a>
+      <a href="#quiz">Quiz</a>
+    </nav>
+    <div class="age-badge" aria-label="For ages 8 to 9">AGES <strong>8–9</strong></div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">YEAR 4 HISTORY</p>
+        <h1>Where will history take <em>you?</em></h1>
+        <p class="intro">Travel through time, meet amazing people and discover how life changed through the ages.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#timeline">Start your journey <span>→</span></a>
+          <a class="video-link" href="#video">▶ Watch the recap</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a child exploring history">
+        <div class="sun"></div><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+        <div class="scroll"><strong>AD 43</strong><small>Romans arrive</small></div>
+        <div class="character">
+          <div class="hair"></div><div class="face"><span class="eye left"></span><span class="eye right"></span><span class="smile"></span></div>
+          <div class="backpack"></div><div class="body"></div><div class="leg leg-left"></div><div class="leg leg-right"></div>
+          <div class="shoe shoe-left"></div><div class="shoe shoe-right"></div>
+        </div>
+        <div class="hill hill-back"></div><div class="hill hill-front"></div>
+      </div>
+    </section>
+
+    <section class="video-section" id="video">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">YOUR HISTORY VIDEO</p>
+          <h2>All aboard the time machine!</h2>
+          <p class="video-intro">Watch and listen to a quick trip through everything we have learned.</p>
+        </div>
+      </div>
+      <div class="video-player">
+        <div class="video-stage" id="videoStage" aria-live="polite">
+          <div class="video-sun"></div>
+          <div class="video-hill video-hill-back"></div>
+          <div class="video-hill video-hill-front"></div>
+          <div class="video-scene">
+            <p class="video-chapter" id="videoChapter">CHAPTER 1 OF 7 · STONE AGE</p>
+            <span class="video-scene-icon" id="videoIcon" aria-hidden="true">🪨</span>
+            <h3 id="videoTitle">The Stone Age</h3>
+            <p class="video-caption" id="videoCaption">People hunted, gathered and made tools from stone.</p>
+          </div>
+          <p class="video-subtitle" id="videoSubtitle" aria-live="polite">Long ago, Stone Age people hunted animals and gathered plants for food. They made tools from stone and bone. Later, some people began farming and building homes. Stonehenge was built over many centuries.</p>
+        </div>
+        <div class="video-controls">
+          <button class="video-control" id="videoPrevious" type="button" aria-label="Previous chapter">←</button>
+          <button class="video-play" id="videoPlay" type="button" aria-pressed="false">▶ Play video</button>
+          <button class="video-control" id="videoNext" type="button" aria-label="Next chapter">→</button>
+          <span class="video-status" id="videoStatus" aria-live="polite">Press play to hear the recap.</span>
+        </div>
+        <div class="video-seek">
+          <input id="videoSeek" type="range" min="0" max="6" value="0" step="1" aria-label="Choose a video chapter">
+          <span id="videoProgress">Chapter 1 of 7</span>
+        </div>
+      </div>
+      <p class="video-note">Narration uses your browser's voice. Captions are always available.</p>
+    </section>
+
+    <section class="timeline-section" id="timeline">
+      <div class="section-heading">
+        <div><p class="eyebrow">YOUR TIMELINE</p><h2>Four periods to explore</h2></div>
+        <div class="timeline-counter"><strong id="periodCount">1</strong> / 4</div>
+      </div>
+      <div class="timeline-track" role="tablist" aria-label="History periods">
+        <button class="period active" role="tab" aria-selected="true" data-period="0"><span class="period-dot"></span><strong>Stone Age</strong><small>8000–2500 BC</small></button>
+        <button class="period" role="tab" aria-selected="false" data-period="1"><span class="period-dot"></span><strong>Romans</strong><small>AD 43–410</small></button>
+        <button class="period" role="tab" aria-selected="false" data-period="2"><span class="period-dot"></span><strong>Vikings</strong><small>AD 793–1066</small></button>
+        <button class="period" role="tab" aria-selected="false" data-period="3"><span class="period-dot"></span><strong>Modern Britain</strong><small>1900s–Today</small></button>
+      </div>
+      <article class="period-card" id="periodCard">
+        <div class="period-visual" id="periodVisual"><span class="visual-icon" id="visualIcon">🪨</span><div class="visual-label" id="visualLabel">STONE AGE</div></div>
+        <div class="period-content">
+          <p class="card-kicker" id="cardKicker">THE EARLIEST PEOPLE</p>
+          <h3 id="periodTitle">Life in the Stone Age</h3>
+          <p id="periodText">Stone Age people were hunter-gatherers. They made tools from stone and bone, then began to farm crops and keep animals.</p>
+          <div class="fact-strip">
+            <div><span>💡</span><p id="factOne"><strong>Did you know?</strong> Stonehenge was built in stages over many centuries.</p></div>
+            <div><span>🧭</span><p id="factTwo"><strong>Key skill:</strong> Using evidence to discover the past.</p></div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="explore-section" id="explore">
+      <div class="section-heading"><div><p class="eyebrow">HISTORIAN'S TOOLKIT</p><h2>Pick an object. Make a discovery.</h2></div></div>
+      <div class="object-grid">
+        <button class="object-card" data-title="Roman coin" data-text="Coins tell historians about emperors, trade and the messages rulers wanted people to remember." data-period="ROMANS"><span class="object-icon coin">C</span><strong>Roman coin</strong><small>Tap to investigate</small></button>
+        <button class="object-card" data-title="Viking rune" data-text="Viking runes are letters carved into stone or wood. They record names, messages and memories." data-period="VIKINGS"><span class="object-icon rune">ᚱ</span><strong>Viking rune</strong><small>Tap to investigate</small></button>
+        <button class="object-card" data-title="Pottery shard" data-text="A broken piece of pottery can reveal when an object was made and how people ate or traded." data-period="STONE AGE"><span class="object-icon pottery">◒</span><strong>Pottery shard</strong><small>Tap to investigate</small></button>
+        <button class="object-card" data-title="Old photograph" data-text="Photographs are primary sources. They show what people wore, where they lived and how places changed." data-period="MODERN"><span class="object-icon photo">▧</span><strong>Old photograph</strong><small>Tap to investigate</small></button>
+      </div>
+    </section>
+
+    <section class="quiz-section" id="quiz">
+      <div class="quiz-copy"><p class="eyebrow">TIME CHALLENGE</p><h2>Ready to test your history skills?</h2><p>Choose the correct answer. There are five questions!</p></div>
+      <div class="quiz-card">
+        <div class="quiz-progress"><span id="quizStep">Question 1 of 5</span><strong id="score">0 pts</strong></div>
+        <div class="progress-bar"><span id="progressFill"></span></div>
+        <h3 id="questionText">When did the Romans first arrive in Britain?</h3>
+        <div class="answers" id="answers"></div>
+        <p class="quiz-feedback" id="feedback" aria-live="polite"></p>
+        <button class="next-button" id="nextButton" type="button" disabled>Next question →</button>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="object-modal" id="objectModal">
+    <button class="modal-close" type="button" aria-label="Close">×</button>
+    <p class="eyebrow" id="modalPeriod">ROMANS</p><h2 id="modalTitle">Roman coin</h2><p id="modalText"></p>
+    <button class="primary-button modal-button" type="button">Keep exploring</button>
+  </dialog>
+
+  <footer><a class="brand footer-brand" href="#top"><span class="brand-mark">⌛</span><span>TIME <strong>TREK</strong></span></a><p>Keep asking questions. Keep exploring the past.</p></footer>
+  <script src="scritpt.js"></script>
+</body>
+</html>
